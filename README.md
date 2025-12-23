@@ -20,8 +20,8 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution URL](https://github.com/ArchieK9/recipe-page)
+- Live Site URL: [Live Site URL](https://recipe-page-pi-nine.vercel.app/)
 
 ## My process
 
@@ -56,8 +56,6 @@ ul, ol{
   list-style-position: inside;
 }
 ```
-
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
 
 ## Author
 
